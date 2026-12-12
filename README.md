@@ -1,6 +1,6 @@
-# Reddit Clone
+# Community Forum Platform
 
-[![CI](https://github.com/dtl915/Reddit_Clone/actions/workflows/ci.yaml/badge.svg)](https://github.com/dtl915/Reddit_Clone/actions/workflows/ci.yaml)
+[![CI](https://github.com/dtl915/Community-Forum-Platform/actions/workflows/ci.yaml/badge.svg)](https://github.com/dtl915/Community-Forum-Platform/actions/workflows/ci.yaml)
 
 A Reddit-style forum: accounts, communities, posts, nested comments and voting.
 The backend is a Flask REST API with PostgreSQL, tested with pytest and deployed automatically
